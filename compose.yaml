@@ -1,0 +1,7 @@
+# compose.yaml del repositorio portainer-gitops
+services:
+  web:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8085:80"
